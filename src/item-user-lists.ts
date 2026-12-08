@@ -6,6 +6,7 @@ import type {
   UserListsServiceInterface,
 } from '@internetarchive/ia-userlist-settings';
 // import spinner from './assets/images/spinner';
+import '@internetarchive/elements/ia-dropdown/ia-icon-label';
 import { createNewList } from './create-new-list';
 import plusIcon from './assets/icons/plusIcon';
 import checkIcon from './assets/icons/checkIcon';

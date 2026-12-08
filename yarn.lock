@@ -208,7 +208,53 @@
   resolved "https://registry.npmjs.org/@humanwhocodes/object-schema/-/object-schema-1.2.1.tgz"
   integrity sha512-ZnQMnLV4e7hDlUvw8H+U8ASL02SS2Gn6+9Ac3wGGLIe7+je2AeAOxPY+izIPJDfFDb7eDjev0Us8MO1iFRN8hA==
 
-"@internetarchive/field-parsers@^0.1.0":
+"@internetarchive/analytics-manager@^0.1.5":
+  version "0.1.5"
+  resolved "https://registry.yarnpkg.com/@internetarchive/analytics-manager/-/analytics-manager-0.1.5.tgz#4c3ce6b12c9717db54017fa8e4e7efd49b0df753"
+  integrity sha512-6p/EB1ls6x0+xU5WyDcpLU7N4Q1VGW4cNgVV52AUw3nmXJPFZsUM7l7iFGjjJvxWK7TpxU10Z8svAzfdpOQUaA==
+
+"@internetarchive/elements@^1.13.0":
+  version "1.13.0"
+  resolved "https://registry.yarnpkg.com/@internetarchive/elements/-/elements-1.13.0.tgz#46a51249fc6f3729472d84cf04649586ea57aa55"
+  integrity sha512-fI7sa0Cpjlt+AFnbUkD7wmedDAUmGZqJWESCAeencW6bwEuKhUokJTSxvhLlRGGoN/SF3zmKgUdJdBDIjxiGjA==
+  dependencies:
+    "@internetarchive/analytics-manager" "^0.1.5"
+    "@internetarchive/fetch-handler" "^1.4.0"
+    "@internetarchive/ia-dropdown" "^2.2.0"
+    "@internetarchive/icon-close" "^1.4.0"
+    "@internetarchive/icon-info" "^1.4.1"
+    "@internetarchive/icon-user" "^1.4.0"
+    "@internetarchive/lazy-loader-service" "^0.2.0"
+    "@internetarchive/local-cache" "^0.2.1"
+    "@internetarchive/metadata-service" "^1.0.4"
+    "@internetarchive/promised-singleton" "^0.2.1"
+    "@internetarchive/recaptcha-manager" "^1.0.0"
+    "@internetarchive/shared-resize-observer" "^0.2.0"
+    "@lit/localize" "^0.12.2"
+    "@types/applepayjs" "^14.0.9"
+    "@types/braintree-web" "^3.143.0"
+    "@types/googlepay" "^0.7.12"
+    "@types/grecaptcha" "^3.0.9"
+    "@types/paypal-checkout-components" "^4.0.8"
+    currency.js "^2.0.4"
+    dayjs "^1.11.23"
+    dompurify "^3.2.5"
+    lit "^2.8.0 || ^3.3.2"
+    magic-snowflakes "^7.0.2"
+    nanoevents "^9.1.0"
+    throttle-debounce "^5.0.2"
+    tslib "^2.8.1"
+    typescript-cookie "^1.0.6"
+    typescript-memoize "^1.1.1"
+
+"@internetarchive/fetch-handler@^1.4.0":
+  version "1.4.0"
+  resolved "https://registry.yarnpkg.com/@internetarchive/fetch-handler/-/fetch-handler-1.4.0.tgz#94029dfe4ddb611530115e204c45c5b1e252b15a"
+  integrity sha512-hAWqvDHQpcjfxOF254GI0ch0UQWetwJnnrrJeEyFpcC9X6Kj7GxSSDa2yAh0mWA69R8MhtGwLX0uRVGisYpDMA==
+  dependencies:
+    "@internetarchive/analytics-manager" "^0.1.5"
+
+"@internetarchive/field-parsers@^0.1.0", "@internetarchive/field-parsers@^0.1.4":
   version "0.1.4"
   resolved "https://registry.npmjs.org/@internetarchive/field-parsers/-/field-parsers-0.1.4.tgz"
   integrity sha512-J5nhMsIU91eXnfoApa6SE0PffPbwK1Cd3YTLX/HjgayzMbXVkQvfebfVKSaoPmzHRRttbtY3Sg9FjviCwBq6qg==
@@ -217,6 +263,11 @@
   version "1.0.0"
   resolved "https://registry.yarnpkg.com/@internetarchive/field-parsers/-/field-parsers-1.0.0.tgz#ee3d3efb280860018193c2c52d54ec784e9bb202"
   integrity sha512-cbD0FtJOjzBm7exxFrzrkHnqbmalKbEXA4i7KrwhUGBojF/QTTLAvaIRXH/bfoiTyCh6YT1/E/mULAQPdB6yvQ==
+
+"@internetarchive/field-parsers@^1.2.0":
+  version "1.2.1"
+  resolved "https://registry.yarnpkg.com/@internetarchive/field-parsers/-/field-parsers-1.2.1.tgz#7734acadcc5acee9f8edb5214231b273e75b8fc3"
+  integrity sha512-4Dx1EBuiAbmYgBPwXFyJdUE+DV9VwwY7kx6qoEGfmRBNjCjgf+hS8Rdoe0GRVc9/6IqrKUJJPRZKMF7vc2G1XQ==
 
 "@internetarchive/ia-activity-indicator@^0.0.4":
   version "0.0.4"
@@ -258,6 +309,14 @@
     "@internetarchive/field-parsers" "^1.0.0"
     typescript-memoize "^1.1.1"
 
+"@internetarchive/iaux-item-metadata@^1.3.0":
+  version "1.5.0"
+  resolved "https://registry.yarnpkg.com/@internetarchive/iaux-item-metadata/-/iaux-item-metadata-1.5.0.tgz#8b7b7a5ec0e1def3b2e0cdf2b4110123d9dbbb9a"
+  integrity sha512-p1wK181a2qrHsSaL+yc6WG3JNbNlD+8g3wFKIIKzbT9ipfmsYnqjOlc8JlQT5OcXXMq4EYYCw21Agi//n9gaTw==
+  dependencies:
+    "@internetarchive/field-parsers" "^1.2.0"
+    typescript-memoize "^1.1.1"
+
 "@internetarchive/icon-close@^1.3.4":
   version "1.3.4"
   resolved "https://registry.npmjs.org/@internetarchive/icon-close/-/icon-close-1.3.4.tgz"
@@ -279,6 +338,13 @@
   dependencies:
     lit "^2.0.2"
 
+"@internetarchive/icon-info@^1.4.1":
+  version "1.4.1"
+  resolved "https://registry.yarnpkg.com/@internetarchive/icon-info/-/icon-info-1.4.1.tgz#e0cb1d9a4dc7a319554614387cd057b37e1b742a"
+  integrity sha512-lxb0K996QA+tpJKqKNHpV+3aSXmLKxfXisHcPfcoGCXxYzPYDqyk6XlcPj3h1H80XgqRk1pWRsHBykOvCui2ZA==
+  dependencies:
+    lit "^2.0.2 || ^3.0.0"
+
 "@internetarchive/icon-user@^1.3.4":
   version "1.3.4"
   resolved "https://registry.npmjs.org/@internetarchive/icon-user/-/icon-user-1.3.4.tgz"
@@ -292,6 +358,30 @@
   integrity sha512-xRlpX954+lLKjC++A+jpIutptHCmVMwLZI/WqOoAQoKfnCNKKvJ6Wcdq4bM/qUDt44Oj2VgP/gM6hSdWyljzEA==
   dependencies:
     lit "^2.0.2 || ^3.0.0"
+
+"@internetarchive/lazy-loader-service@^0.2.0":
+  version "0.2.0"
+  resolved "https://registry.yarnpkg.com/@internetarchive/lazy-loader-service/-/lazy-loader-service-0.2.0.tgz#628709cbc6a9f398c5305e086e7be1d17484bbd7"
+  integrity sha512-SI/ADWnIhdtuAbxkeOItb0xOqco+ueVtwEAdEb0D60sFngUCUpBr/EXeIeh+ykXveO9pmd5J0ZVpgEfKdbhE+g==
+  dependencies:
+    nanoevents "^6.0.2"
+
+"@internetarchive/local-cache@^0.2.1":
+  version "0.2.1"
+  resolved "https://registry.yarnpkg.com/@internetarchive/local-cache/-/local-cache-0.2.1.tgz#fa416cae81227228b73f51d82f3361d460e27539"
+  integrity sha512-8FFAvEEoazktWsIEod2NVYp0r+Fk3OxM8woe42mNlXHbht3Je98yQjooIFiA3/sJYB7xsZB2RHzUzh+GmBHFgw==
+  dependencies:
+    idb-keyval "^6.1.0"
+
+"@internetarchive/metadata-service@^1.0.4":
+  version "1.1.1"
+  resolved "https://registry.yarnpkg.com/@internetarchive/metadata-service/-/metadata-service-1.1.1.tgz#9cc70094642c145eda97cc6ee4981aee9c89d883"
+  integrity sha512-76Jr4kSkTwZFPCQJVkYGf9vsFZw4JuxIZKFiZdavEBt2mKoLw0bkX6LQBJ31LxJfy6fZWUjAGcK9D9AjIwhZ6A==
+  dependencies:
+    "@internetarchive/field-parsers" "^0.1.4"
+    "@internetarchive/iaux-item-metadata" "^1.3.0"
+    "@internetarchive/result-type" "^0.0.1"
+    typescript-memoize "^1.1.1"
 
 "@internetarchive/modal-manager@^2.0.0":
   version "2.0.0"
@@ -316,6 +406,20 @@
     lit "^2.8.0 || ^3.3.2"
     throttle-debounce "^5.0.2"
 
+"@internetarchive/promised-singleton@^0.2.1":
+  version "0.2.1"
+  resolved "https://registry.yarnpkg.com/@internetarchive/promised-singleton/-/promised-singleton-0.2.1.tgz#71abeffc85036055a289e5cd00c03806ec8b07b1"
+  integrity sha512-HR0bg3AuY0ffJ3m2vQyFo1qXhg12olAlef0L2nD05xr+7z3qZb5K3/NBcN16k523f9Y6z5T/ELf3U+IVHAVF7w==
+
+"@internetarchive/recaptcha-manager@^1.0.0":
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/@internetarchive/recaptcha-manager/-/recaptcha-manager-1.0.0.tgz#5e9c32347b93adf913fe2ab66c5b7f741dbc4e17"
+  integrity sha512-/L5QQB88gz88NblU8n+sRFbH1ye1QBdNkBL7eDOPrKqkshnUrL/E5O6u5/v8CDoYJ2EA+0Qadd3TSiFPZTzvmA==
+  dependencies:
+    "@internetarchive/lazy-loader-service" "^0.2.0"
+    "@types/grecaptcha" "^2"
+    lit "^2.8.0"
+
 "@internetarchive/result-type@^0.0.1":
   version "0.0.1"
   resolved "https://registry.npmjs.org/@internetarchive/result-type/-/result-type-0.0.1.tgz"
@@ -329,6 +433,11 @@
     "@internetarchive/iaux-item-metadata" "^1.1.0"
     "@internetarchive/result-type" "^0.0.1"
     typescript-memoize "^1.1.1"
+
+"@internetarchive/shared-resize-observer@^0.2.0":
+  version "0.2.0"
+  resolved "https://registry.yarnpkg.com/@internetarchive/shared-resize-observer/-/shared-resize-observer-0.2.0.tgz#afe51f7dc9507ac6cf7be8966a49e2a4c6c25ff3"
+  integrity sha512-E5Jh6rX03usPkihB/lnGpoL3qedE84NLRHxuAEGrlwC0zyQ7xTr6NNQWwKBDzG1OBcCrUJXIWaQuJdjqo+og1Q==
 
 "@internetarchive/user-service@^0.1.3":
   version "0.1.3"
@@ -392,6 +501,13 @@
   version "1.5.1"
   resolved "https://registry.yarnpkg.com/@lit-labs/ssr-dom-shim/-/ssr-dom-shim-1.5.1.tgz#3166900c0d481f03d6d4133686e0febf760d521d"
   integrity sha512-Aou5UdlSpr5whQe8AA/bZG0jMj96CoJIWbGfZ91qieWu5AWUMKw8VR/pAkQkJYvBNhmCcWnZlyyk5oze8JIqYA==
+
+"@lit/localize@^0.12.2":
+  version "0.12.2"
+  resolved "https://registry.yarnpkg.com/@lit/localize/-/localize-0.12.2.tgz#5c7819e91693d1de19fd3a97744c105e8d2b3c32"
+  integrity sha512-Qv9kvgJKDq/JVSwXOxuWvQnnOBysHA99ti9im9a4fImCmx+fto+XXcUYQbjZHqiueEEc4V20PcRDPO+1g/6seQ==
+  dependencies:
+    lit "^3.2.0"
 
 "@lit/reactive-element@^1.0.0 || ^2.0.0", "@lit/reactive-element@^1.3.0", "@lit/reactive-element@^1.6.0":
   version "1.6.0"
@@ -643,6 +759,11 @@
   dependencies:
     "@types/node" "*"
 
+"@types/applepayjs@^14.0.9":
+  version "14.0.9"
+  resolved "https://registry.yarnpkg.com/@types/applepayjs/-/applepayjs-14.0.9.tgz#66b760691f146a17009c4be808d0a341b776f429"
+  integrity sha512-xEprYbb0TEP/XIiDPbVnTYpDai8fTFpsQfVSfTd81Is2GOMUy7ie019eyX6Mz2ECxfjoUVKaiGSL577roIeHCg==
+
 "@types/babel__code-frame@^7.0.2":
   version "7.0.3"
   resolved "https://registry.npmjs.org/@types/babel__code-frame/-/babel__code-frame-7.0.3.tgz"
@@ -655,6 +776,14 @@
   dependencies:
     "@types/connect" "*"
     "@types/node" "*"
+
+"@types/braintree-web@^3.143.0":
+  version "3.143.2"
+  resolved "https://registry.yarnpkg.com/@types/braintree-web/-/braintree-web-3.143.2.tgz#1302b7fb6d391a71e35ff229a17f3e2808a215fe"
+  integrity sha512-eRCbmKRMDvFbJUUv7CSVXrmRcKlrYd0gORjA2nQpOblIpbGsqYvPs3t5Am0DZWQ3rVwAer8b6BhaK967BlIIeg==
+  dependencies:
+    "@types/googlepay" "*"
+    "@types/paypal-checkout-components" "*"
 
 "@types/chai-dom@^1.11.0":
   version "1.11.3"
@@ -741,6 +870,21 @@
     "@types/express-serve-static-core" "^4.17.18"
     "@types/qs" "*"
     "@types/serve-static" "*"
+
+"@types/googlepay@*", "@types/googlepay@^0.7.12":
+  version "0.7.13"
+  resolved "https://registry.yarnpkg.com/@types/googlepay/-/googlepay-0.7.13.tgz#e0e0e07a470ede1b80b2932b9a587370f84eb5b0"
+  integrity sha512-Tj9Y/UfYxUHepJe84AXeLLeBaNHySq9NorRTQ0M2uzqEBS+mmzdJYJeK2Z4XhO58gtkndC0915DM7eIn90DCPA==
+
+"@types/grecaptcha@^2":
+  version "2.0.36"
+  resolved "https://registry.yarnpkg.com/@types/grecaptcha/-/grecaptcha-2.0.36.tgz#c5eaf271ac8a170f073f85aa2e28f2ca3b61df40"
+  integrity sha512-SfzcAJPls94/Lz1FznWe6Vm9NLkakhGmk3EO7g2QdkDDR2OU4FH63YILnDpGIU6l7gPnsf5WQ81Kr05JOYAlZw==
+
+"@types/grecaptcha@^3.0.9":
+  version "3.0.9"
+  resolved "https://registry.yarnpkg.com/@types/grecaptcha/-/grecaptcha-3.0.9.tgz#9f3b07ec06c8fff221aa6fc124fe5b8a0e2c3349"
+  integrity sha512-fFxMtjAvXXMYTzDFK5NpcVB7WHnrHVLl00QzEGpuFxSAC789io6M+vjcn+g5FTEamIJtJr/IHkCDsqvJxeWDyw==
 
 "@types/http-assert@*":
   version "1.5.3"
@@ -834,6 +978,11 @@
   resolved "https://registry.npmjs.org/@types/parse5/-/parse5-6.0.3.tgz"
   integrity sha512-SuT16Q1K51EAVPz1K29DJ/sXjhSQ0zjvsypYJ6tlwVsRV9jwW5Adq2ch8Dq8kDBCkYnELS7N7VNCSB5nC56t/g==
 
+"@types/paypal-checkout-components@*", "@types/paypal-checkout-components@^4.0.8":
+  version "4.0.8"
+  resolved "https://registry.yarnpkg.com/@types/paypal-checkout-components/-/paypal-checkout-components-4.0.8.tgz#dae11a164fb77fe370b013c0be44951bdc4ebf4d"
+  integrity sha512-Z3IWbFPGdgL3O+Bg+TyVmMT8S3uGBsBjw3a8uRNR4OlYWa9m895djENErJMYU8itoki9rtcQMzoHOSFn8NFb1A==
+
 "@types/qs@*":
   version "6.9.7"
   resolved "https://registry.npmjs.org/@types/qs/-/qs-6.9.7.tgz"
@@ -886,6 +1035,11 @@
   version "2.0.2"
   resolved "https://registry.npmjs.org/@types/trusted-types/-/trusted-types-2.0.2.tgz"
   integrity sha512-F5DIZ36YVLE+PN+Zwws4kJogq47hNgX3Nx6WyDJ3kcplxyke3XIzB8uK5n/Lpm1HBsbGzd6nmGehL8cPekP+Tg==
+
+"@types/trusted-types@^2.0.7":
+  version "2.0.7"
+  resolved "https://registry.yarnpkg.com/@types/trusted-types/-/trusted-types-2.0.7.tgz#baccb07a970b91707df3a3e8ba6896c57ead2d11"
+  integrity sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw==
 
 "@types/ws@^7.4.0":
   version "7.4.7"
@@ -1782,6 +1936,11 @@ cross-spawn@^7.0.0, cross-spawn@^7.0.2:
     shebang-command "^2.0.0"
     which "^2.0.1"
 
+currency.js@^2.0.4:
+  version "2.0.4"
+  resolved "https://registry.yarnpkg.com/currency.js/-/currency.js-2.0.4.tgz#a8a4d69be3b2e509bf67a560c78220bc04809cf1"
+  integrity sha512-6/OplJYgJ0RUlli74d93HJ/OsKVBi8lB1+Z6eJYS1YZzBuIp4qKKHpJ7ad+GvTlWmLR/hLJOWTykN5Nm8NJ7+w==
+
 data-uri-to-buffer@^5.0.1:
   version "5.0.1"
   resolved "https://registry.npmjs.org/data-uri-to-buffer/-/data-uri-to-buffer-5.0.1.tgz"
@@ -1793,6 +1952,11 @@ date-fns@^2.30.0:
   integrity sha512-fnULvOpxnC5/Vg3NCiWelDsLiUc9bRwAPs/+LfTLNvetFCtCTN+yQz15C/fs4AwX1R9K5GLtLfn8QW+dWisaAw==
   dependencies:
     "@babel/runtime" "^7.21.0"
+
+dayjs@^1.11.23:
+  version "1.11.23"
+  resolved "https://registry.yarnpkg.com/dayjs/-/dayjs-1.11.23.tgz#b0a363506dde5f36cf5075e42ebe8115165a8c79"
+  integrity sha512-QDTCU0M0MxR3hQfnlDJfwekQiaanm1ubOD231u73WBckQ/fsamwRLiE2GBz6D3a/xF1NgfiDLJjXBa1hYOYTtQ==
 
 debounce@^1.2.0:
   version "1.2.1"
@@ -2136,6 +2300,13 @@ domhandler@^5.0.1, domhandler@^5.0.2:
   integrity sha512-cgwlv/1iFQiFnU96XXgROh8xTeetsnJiDsTc7TYCLFd9+/WNkIqPTxiM/8pSd8VIrhXGTf1Ny1q1hquVqDJB5w==
   dependencies:
     domelementtype "^2.3.0"
+
+dompurify@^3.2.5:
+  version "3.5.1"
+  resolved "https://registry.yarnpkg.com/dompurify/-/dompurify-3.5.1.tgz#554f0ec067e61a0952c4d922e4a89b0809331558"
+  integrity sha512-9fRTM0QJhaSDzR2y4Ym59AW3J3wvNIsQrFQmDilCsExEA/Daks2t5UXh75tE38PB7v8S2/3+JP1UT89Zo9YvEg==
+  optionalDependencies:
+    "@types/trusted-types" "^2.0.7"
 
 domutils@^3.0.1:
   version "3.0.1"
@@ -3122,6 +3293,11 @@ iconv-lite@0.4.24:
   dependencies:
     safer-buffer ">= 2.1.2 < 3"
 
+idb-keyval@^6.1.0:
+  version "6.3.0"
+  resolved "https://registry.yarnpkg.com/idb-keyval/-/idb-keyval-6.3.0.tgz#3fa4c062fcaddd7e577c51b51f69924bccfb58e6"
+  integrity sha512-um+2dgAWmYsu615EXpWVwSmapJhON0G43t3Ka/EVaohzPQXSMqKEqeDK/oIW3Ow+BXaF2PvSc+oBTFp793A5Ow==
+
 ieee754@^1.1.13:
   version "1.2.1"
   resolved "https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz"
@@ -3752,6 +3928,15 @@ lit@^2.0.2, lit@^2.2.2, lit@^2.8.0:
     lit-element "^4.2.0"
     lit-html "^3.3.0"
 
+lit@^3.2.0:
+  version "3.3.3"
+  resolved "https://registry.yarnpkg.com/lit/-/lit-3.3.3.tgz#93579885e51a20a772c68482a34706fe1636e8f0"
+  integrity sha512-fycuvZg/hkpozL00lm1pEJH5nN/lr9ZXd6mJI2HSN4+Bzc+LDNdEApJ6HFbPkdFNHLvOplIIuJvxkS4XUxqirw==
+  dependencies:
+    "@lit/reactive-element" "^2.1.0"
+    lit-element "^4.2.0"
+    lit-html "^3.3.0"
+
 locate-path@^2.0.0:
   version "2.0.0"
   resolved "https://registry.npmjs.org/locate-path/-/locate-path-2.0.0.tgz"
@@ -3865,6 +4050,11 @@ madge@^6.0.0:
     ts-graphviz "^1.5.0"
     typescript "^3.9.5"
     walkdir "^0.4.1"
+
+magic-snowflakes@^7.0.2:
+  version "7.1.0"
+  resolved "https://registry.yarnpkg.com/magic-snowflakes/-/magic-snowflakes-7.1.0.tgz#4ef5f2aa5683ce176ef3ddd464eca2da5e3cf0ff"
+  integrity sha512-7giJ3f8REhwPDbRwdtQNPW6zZwWBlIuZTXtHJwRP+tO659BDz8Hw5pl9Sa0WVl/b1LUJEO/WwWYdaqdRtdW4RQ==
 
 make-dir@^3.0.0, make-dir@^3.0.2:
   version "3.1.0"
@@ -4007,6 +4197,16 @@ nanocolors@^0.2.1:
   version "0.2.13"
   resolved "https://registry.npmjs.org/nanocolors/-/nanocolors-0.2.13.tgz"
   integrity sha512-0n3mSAQLPpGLV9ORXT5+C/D4mwew7Ebws69Hx4E2sgz2ZA5+32Q80B9tL8PbL7XHnRDiAxH/pnrUJ9a4fkTNTA==
+
+nanoevents@^6.0.2:
+  version "6.0.2"
+  resolved "https://registry.yarnpkg.com/nanoevents/-/nanoevents-6.0.2.tgz#3824031c7beab754b04ae5a17936c0fc7b6a183c"
+  integrity sha512-FRS2otuFcPPYDPYViNWQ42+1iZqbXydinkRHTHFxrF4a1CpBfmydR9zkI44WSXAXCyPrkcGtPk5CnpW6Y3lFKQ==
+
+nanoevents@^9.1.0:
+  version "9.1.0"
+  resolved "https://registry.yarnpkg.com/nanoevents/-/nanoevents-9.1.0.tgz#76c8c86ed54a26131ada5a0a1c5682f48690dbb7"
+  integrity sha512-Jd0fILWG44a9luj8v5kED4WI+zfkkgwKyRQKItTtlPfEsh7Lznfi1kr8/iZ+XAIss4Qq5GqRB0qtWbaz9ceO/A==
 
 nanoid@^3.1.25, nanoid@^3.3.4:
   version "3.3.4"
@@ -5201,6 +5401,11 @@ tslib@^2.0.1, tslib@^2.1.0, tslib@^2.4.0:
   resolved "https://registry.npmjs.org/tslib/-/tslib-2.4.0.tgz"
   integrity sha512-d6xOpEDfsi2CZVlPQzGeux8XMwLT9hssAsaPYExaQMuYskwb+x1x7J371tWlbBdWHroy99KnVB6qIkUbs5X3UQ==
 
+tslib@^2.8.1:
+  version "2.9.1"
+  resolved "https://registry.yarnpkg.com/tslib/-/tslib-2.9.1.tgz#8986213ba2f17f38ba39a7c43d0e565a9134ff5f"
+  integrity sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==
+
 tsscmp@1.0.6:
   version "1.0.6"
   resolved "https://registry.npmjs.org/tsscmp/-/tsscmp-1.0.6.tgz"
@@ -5265,10 +5470,15 @@ typescript@^3.9.10, typescript@^3.9.5, typescript@^3.9.7:
   resolved "https://registry.npmjs.org/typescript/-/typescript-3.9.10.tgz"
   integrity sha512-w6fIxVE/H1PkLKcCPsFqKE7Kv7QUwhU8qQY2MueZXWx5cPZdwFupLgKK3vntcK98BtNHZtAF4LA/yl2a7k8R6Q==
 
-typescript@^4.0.0, typescript@^4.5.5, typescript@^4.7.4:
+typescript@^4.0.0, typescript@^4.5.5:
   version "4.7.4"
   resolved "https://registry.npmjs.org/typescript/-/typescript-4.7.4.tgz"
   integrity sha512-C0WQT0gezHuw6AdY1M2jxUO83Rjf0HP7Sk1DtXj6j1EwkQNZrHAg2XPWlq62oqEhYvONq5pkC2Y9oPljWToLmQ==
+
+typescript@^5.4.0:
+  version "5.9.3"
+  resolved "https://registry.yarnpkg.com/typescript/-/typescript-5.9.3.tgz#5b4f59e15310ab17a216f5d6cf53ee476ede670f"
+  integrity sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==
 
 typescript@~5.2.0:
   version "5.2.2"

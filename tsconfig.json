@@ -2,8 +2,9 @@
   "compilerOptions": {
     "target": "es2018",
     "module": "esnext",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "noEmitOnError": true,
+    "skipLibCheck": true,
     "lib": ["es2017", "dom"],
     "strict": true,
     "esModuleInterop": false,
@@ -15,7 +16,7 @@
     "inlineSources": true,
     "rootDir": "./",
     "declaration": true,
-    "importsNotUsedAsValues": "error",
+    "verbatimModuleSyntax": true,
     "plugins": [
       {
         "name": "ts-lit-plugin"
