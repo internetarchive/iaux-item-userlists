@@ -7,18 +7,19 @@ import {
   LitElement,
   nothing,
   type TemplateResult,
-  PropertyValues,
+  type PropertyValues,
 } from 'lit';
 import { property, customElement, state, query } from 'lit/decorators.js';
 import { Task, TaskStatus, initialState } from '@lit/task';
-import type { IaDropdown } from '@internetarchive/ia-dropdown';
+import type { IADropdown } from '@internetarchive/elements/ia-dropdown/ia-dropdown';
 import {
   type UserListsServiceInterface,
   type UserList,
   UserListsServiceFactory,
 } from './user-lists-service';
 
-import '@internetarchive/ia-dropdown';
+import '@internetarchive/elements/ia-dropdown/ia-dropdown';
+import '@internetarchive/elements/ia-dropdown/ia-icon-label';
 import './item-user-lists';
 
 import spinner from './assets/images/spinner';
@@ -61,7 +62,7 @@ export class IaItemUserLists extends LitElement {
   @state() private userListsService: UserListsServiceInterface =
     UserListsServiceFactory.create({ serviceUrl: this.baseHost });
 
-  @query('ia-dropdown') private dropdown!: IaDropdown;
+  @query('ia-dropdown') private dropdown!: IADropdown;
 
   private listID: string = '';
 
